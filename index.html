@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Earth Lord - Technical Support</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+
+        .lang-switch {
+            text-align: center;
+            padding: 20px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .lang-switch button {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 8px 20px;
+            margin: 0 5px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: all 0.3s;
+        }
+
+        .lang-switch button:hover {
+            background: #764ba2;
+            transform: translateY(-2px);
+        }
+
+        .lang-switch button.active {
+            background: #764ba2;
+        }
+
+        .content {
+            padding: 40px 30px;
+        }
+
+        .content section {
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 1.8em;
+        }
+
+        h3 {
+            color: #764ba2;
+            margin-bottom: 10px;
+            margin-top: 20px;
+            font-size: 1.3em;
+        }
+
+        p {
+            margin-bottom: 15px;
+            color: #555;
+        }
+
+        ul {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+
+        li {
+            margin-bottom: 8px;
+            color: #555;
+        }
+
+        .contact {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+
+        .contact a {
+            color: #667eea;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .contact a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #f8f9fa;
+            color: #666;
+            font-size: 0.9em;
+        }
+
+        .lang-content {
+            display: none;
+        }
+
+        .lang-content.active {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌍 Earth Lord</h1>
+            <p>Technical Support</p>
+        </header>
+
+        <div class="lang-switch">
+            <button onclick="switchLang('en')" class="lang-btn active" data-lang="en">English</button>
+            <button onclick="switchLang('zh')" class="lang-btn" data-lang="zh">中文</button>
+        </div>
+
+        <!-- English Content -->
+        <div class="content lang-content active" id="lang-en">
+            <section>
+                <h2>Welcome to Earth Lord</h2>
+                <p>Earth Lord is a location-based post-apocalyptic survival game. Explore the real world, scavenge for supplies, claim territories, and become the lord of the new earth!</p>
+            </section>
+
+            <section>
+                <h2>Common Questions</h2>
+
+                <h3>1. How do I get started?</h3>
+                <p>After downloading the app, you'll need to:</p>
+                <ul>
+                    <li>Allow location permissions so the app can show your position on the map</li>
+                    <li>Create an account or sign in</li>
+                    <li>Start exploring nearby points of interest (POI)</li>
+                </ul>
+
+                <h3>2. Location permissions</h3>
+                <p>Earth Lord requires location access to provide core gameplay features:</p>
+                <ul>
+                    <li>Show your current position on the map</li>
+                    <li>Discover nearby scavengeable locations</li>
+                    <li>Claim territories in the real world</li>
+                    <li>Track exploration progress</li>
+                </ul>
+                <p>To enable location access: Settings → Privacy & Security → Location Services → Earth Lord → While Using the App</p>
+
+                <h3>3. How do I scavenge?</h3>
+                <p>Walk near a point of interest (POI) on the map. When you're close enough, a notification will appear allowing you to scavenge that location for supplies.</p>
+
+                <h3>4. What is AI-generated content?</h3>
+                <p>The game uses AI to generate unique item names and stories based on your location, making each discovery feel special and contextual.</p>
+
+                <h3>5. Language settings</h3>
+                <p>The app supports both Chinese and English. You can change the language in: Settings → Language Settings</p>
+            </section>
+
+            <section>
+                <h2>Technical Requirements</h2>
+                <ul>
+                    <li>iOS 17.0 or later</li>
+                    <li>Internet connection required</li>
+                    <li>Location services must be enabled</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Need Help?</h2>
+                <div class="contact">
+                    <p><strong>Email Support:</strong> <a href="mailto:support@earthlord.com">support@earthlord.com</a></p>
+                    <p><strong>Response Time:</strong> We typically respond within 24-48 hours</p>
+                    <p>When contacting support, please include:</p>
+                    <ul>
+                        <li>Your device model and iOS version</li>
+                        <li>A detailed description of the issue</li>
+                        <li>Screenshots if applicable</li>
+                    </ul>
+                </div>
+            </section>
+        </div>
+
+        <!-- Chinese Content -->
+        <div class="content lang-content" id="lang-zh">
+            <section>
+                <h2>欢迎来到地球新主</h2>
+                <p>《地球新主》是一款基于真实地理位置的末日生存游戏。探索现实世界，搜刮物资，圈占领地，成为新地球的主宰！</p>
+            </section>
+
+            <section>
+                <h2>常见问题</h2>
+
+                <h3>1. 如何开始游戏？</h3>
+                <p>下载应用后，您需要：</p>
+                <ul>
+                    <li>授权定位权限，以便应用在地图上显示您的位置</li>
+                    <li>创建账户或登录</li>
+                    <li>开始探索附近的兴趣点（POI）</li>
+                </ul>
+
+                <h3>2. 定位权限</h3>
+                <p>《地球新主》需要位置访问权限来提供核心游戏功能：</p>
+                <ul>
+                    <li>在地图上显示您的当前位置</li>
+                    <li>发现附近可搜刮的地点</li>
+                    <li>在现实世界中圈占领地</li>
+                    <li>追踪探索进度</li>
+                </ul>
+                <p>开启定位权限：设置 → 隐私与安全性 → 定位服务 → 地球新主 → 使用应用期间</p>
+
+                <h3>3. 如何搜刮物资？</h3>
+                <p>在地图上靠近兴趣点（POI）。当您距离足够近时，会出现通知，允许您搜刮该地点获取物资。</p>
+
+                <h3>4. 什么是 AI 生成内容？</h3>
+                <p>游戏使用 AI 根据您的位置生成独特的物品名称和故事，使每次发现都感觉特别且贴合实际。</p>
+
+                <h3>5. 语言设置</h3>
+                <p>应用支持中文和英文。您可以在以下位置更改语言：设置 → 语言设置</p>
+            </section>
+
+            <section>
+                <h2>技术要求</h2>
+                <ul>
+                    <li>iOS 17.0 或更高版本</li>
+                    <li>需要互联网连接</li>
+                    <li>必须启用定位服务</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>需要帮助？</h2>
+                <div class="contact">
+                    <p><strong>邮件支持：</strong> <a href="mailto:support@earthlord.com">support@earthlord.com</a></p>
+                    <p><strong>响应时间：</strong> 我们通常在 24-48 小时内回复</p>
+                    <p>联系技术支持时，请包含：</p>
+                    <ul>
+                        <li>您的设备型号和 iOS 版本</li>
+                        <li>问题的详细描述</li>
+                        <li>如适用，请提供截图</li>
+                    </ul>
+                </div>
+            </section>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 Earth Lord. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script>
+        function switchLang(lang) {
+            // Hide all language contents
+            document.querySelectorAll('.lang-content').forEach(el => {
+                el.classList.remove('active');
+            });
+
+            // Remove active class from all buttons
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+
+            // Show selected language content
+            document.getElementById('lang-' + lang).classList.add('active');
+
+            // Add active class to selected button
+            document.querySelector('.lang-btn[data-lang="' + lang + '"]').classList.add('active');
+        }
+    </script>
+</body>
+</html>
