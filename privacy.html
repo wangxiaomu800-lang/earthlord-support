@@ -143,8 +143,8 @@
 <body>
     <div class="container">
         <header>
-            <h1>🌍 Apocalypse Lord</h1>
-            <p>Privacy Policy</p>
+            <h1 id="header-title">🌍 Apocalypse Lord</h1>
+            <p id="header-subtitle">Privacy Policy</p>
         </header>
 
         <div class="lang-switch">
@@ -426,6 +426,15 @@
 
             // Add active class to selected button
             document.querySelector('.lang-btn[data-lang="' + lang + '"]').classList.add('active');
+
+            // Update header based on language
+            if (lang === 'zh') {
+                document.getElementById('header-title').textContent = '🌍 末日领主';
+                document.getElementById('header-subtitle').textContent = '隐私政策';
+            } else {
+                document.getElementById('header-title').textContent = '🌍 Apocalypse Lord';
+                document.getElementById('header-subtitle').textContent = 'Privacy Policy';
+            }
         }
     </script>
 </body>
